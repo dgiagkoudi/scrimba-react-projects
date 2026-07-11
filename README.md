@@ -6,11 +6,11 @@ This repository contains 5 React applications developed as part of the [Scrimba 
 
 | Project Name | Description | Key Topics Covered | Live Demo |
 | :--- | :--- | :--- | :--- |
-| **Travel Journal** | A visual travel log showcasing places visited, passing data dynamically via props. | Functional Components, Props, Styling | [Live Link](https://scrimba-react-projects.vercel.app) |
-| **Chef AI** | An interactive recipe generator application. | State management, Event Handling | [Live Link](https://scrimba-react-projects-gfag.vercel.app) |
-| **Badge Generator** | A dynamic form layout that renders badges based on user input. | Controlled Inputs, Form State | [Live Link](https://scrimba-react-projects-l7t5.vercel.app) |
-| **Tenzies Game** | The classic dice-rolling game featuring win-condition side effects. | Conditional Rendering, `useEffect` | [Live Link](https://scrimba-react-projects-ak2h.vercel.app) |
-| **Assembly Endgame** | A multi-feature word guessing game built using foundational core concepts. | State lifting, Complex logic | [Live Link](https://scrimba-react-projects-v6xk.vercel.app) |
+| **Travel Journal** | A visual travel log showcasing places visited, passing data dynamically via props. | Functional Components, Props, Styling | [Live Link](https://dgiagkoudi-travel-journal.vercel.app/) |
+| **Chef AI** | An interactive recipe generator application. | State management, Event Handling | [Live Link](https://dgiagkoudi-chef-ai.vercel.app/) |
+| **Badge Generator** | A dynamic form layout that renders badges based on user input. | Controlled Inputs, Form State | [Live Link](https://dgiagkoudi-badge-generator.vercel.app/) |
+| **Tenzies Game** | The classic dice-rolling game featuring win-condition side effects. | Conditional Rendering, `useEffect` | [Live Link](https://dgiagkoudi-tenzies.vercel.app/) |
+| **Assembly Endgame** | A multi-feature word guessing game built using foundational core concepts. | State lifting, Complex logic | [Live Link](https://dgiagkoudi-assembly-endgame.vercel.app/) |
 
 ## Repository Structure
 
